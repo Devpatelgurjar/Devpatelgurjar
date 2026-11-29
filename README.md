@@ -1,81 +1,146 @@
-name: Profile 3D + Snake
+<!-- ============ HEADER ============ -->
+<div align="center">
 
-on:
-  schedule:
-    - cron: "0 18 * * *"   # daily
-  workflow_dispatch:        # allows manual run
+<img src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:00F5FF,50:7B2FF7,100:FF00C8&text=DEV%20GURJAR&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%E2%9F%A8%20FULL-STACK%20ENGINEER%20%E2%80%A2%20BUILDING%20THE%20WEB%20OF%202050%20%E2%9F%A9&descSize=16&descAlignY=60" width="100%" alt="header"/>
 
-permissions:
-  contents: write
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3000&pause=900&color=00F5FF&center=true&vCenter=true&multiline=false&width=720&height=50&lines=%3E+initializing+dev_gurjar.exe+...;%3E+React+%7C+Node+%7C+Express+%7C+MongoDB;%3E+Frontend+%E2%86%92+Backend+%E2%86%92+Full-Stack;%3E+Turning+coffee+into+scalable+code+%E2%98%95;%3E+status%3A+ONLINE+%F0%9F%9F%A2" alt="Typing SVG" />
+</a>
 
-jobs:
-  profile-3d:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-      - name: Commit generated files
-        run: |<h1 align="center">Hi 👋, I'm Dev Gurjar</h1>
-<h3 align="center">Software Developer | Tech Enthusiast</h3>
+<br/>
 
-<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+<img src="https://komarev.com/ghpvc/?username=Devpatelgurjar&label=NEURAL+LINK+VISITS&color=7B2FF7&style=for-the-badge" alt="views"/>
+<img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-00F5FF?style=for-the-badge&labelColor=0d1117" alt="status"/>
+<img src="https://img.shields.io/badge/BASE-INDORE%2C_INDIA-FF00C8?style=for-the-badge&labelColor=0d1117" alt="location"/>
 
-- 🔥 I specialize in **React.js, JavaScript, Node.js, Express.js**
-- 🔭 I’m working across **Frontend | Backend | Full-Stack **
-- 💬 Ask me about: **Web Dev*
-- 📫 Reach me at: **devpatelgurjar1@gmail.com**
-- 🎮 Hobbies: Tech, Writing, Anime
+</div>
 
 ---
 
-### 🚀 Languages and Tools:
+## ⚡ `> whoami`
 
-<p align="left">
-<!--   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40"/> -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40"/>
-<!--   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40"/> -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
-</p>
+<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+
+```js
+const dev = {
+  name:      "Dev Gurjar",
+  role:      "Software Developer | Tech Enthusiast",
+  stack:     ["React.js", "JavaScript", "Node.js", "Express.js", "MongoDB"],
+  focus:     "Frontend | Backend | Full-Stack",
+  askMeAbout: "Web Development",
+  hobbies:   ["Tech", "Writing", "Anime"],
+  mission:   "Build fast, beautiful, human-first software.",
+  contact:   "devpatelgurjar1@gmail.com"
+};
+```
+
+> 🛰️ *"The best interface is the one that feels like the future and works like magic."*
+
+<br/>
 
 ---
 
-### 📫 Connect with me:
+## 🧬 `> load --tech-stack`
 
-<p align="left">
-  <a href="https://twitter.com/DevGurjar677025" target="_blank">
-    <img src="https://img.icons8.com/fluency/48/twitter.png" alt="Twitter" width="40" height="40"/>
-  </a>
-  <a href="[https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/dev-gurjar-b82bb925b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40"/>
-  </a>
-</p>
+<div align="center">
 
-          git config user.name "github-actions"
-          git config user.email "github-actions@github.com"
-          git add -A .
-          git commit -m "chore: update 3D contribution graph" || exit 0
-          git push
+<img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,git,github,html,css,vscode,postman&theme=dark&perline=11" alt="skills"/>
 
-  snake:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+<br/><br/>
+
+<img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=00F5FF"/>
+<img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+<img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=68A063"/>
+<img src="https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=47A248"/>
+<img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032"/>
+
+</div>
+
+<details>
+<summary><b>🔓 Click to expand: skill power levels</b></summary>
+<br/>
+
+| Module | Power Level |
+|:--|:--|
+| ⚛️ React.js | ![](https://progress-bar.xyz/85/?title=&width=250&color=00F5FF) |
+| 🟨 JavaScript | ![](https://progress-bar.xyz/90/?title=&width=250&color=7B2FF7) |
+| 🟩 Node.js | ![](https://progress-bar.xyz/80/?title=&width=250&color=FF00C8) |
+| 🚂 Express.js | ![](https://progress-bar.xyz/80/?title=&width=250&color=00F5FF) |
+| 🍃 MongoDB | ![](https://progress-bar.xyz/75/?title=&width=250&color=7B2FF7) |
+
+</details>
+
+---
+
+## 🧊 `> render --3d contributions`
+
+<div align="center">
+
+<!-- Generated daily by the GitHub Action in .github/workflows/profile-3d.yml -->
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+
+</div>
+
+---
+
+## 📊 `> fetch --github-stats`
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Devpatelgurjar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F5FF&icon_color=FF00C8&text_color=c9d1d9&ring_color=7B2FF7&count_private=true" alt="stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devpatelgurjar&layout=donut&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F5FF&text_color=c9d1d9" alt="top langs"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Devpatelgurjar&theme=tokyonight&hide_border=true&background=0d1117&ring=7B2FF7&fire=FF00C8&currStreakLabel=00F5FF&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="streak"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Devpatelgurjar&bg_color=0d1117&color=00F5FF&line=7B2FF7&point=FF00C8&area=true&area_color=7B2FF7&hide_border=true&title_color=00F5FF" width="100%" alt="activity graph"/>
+
+</div>
+
+<details>
+<summary><b>🏆 Click to expand: trophy chamber</b></summary>
+<br/>
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Devpatelgurjar&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="trophies"/>
+
+</div>
+</details>
+
+---
+
+## 🐍 `> run --snake.exe`
+
+<div align="center">
+
+<!-- Generated by the same Action; lives on the "output" branch -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devpatelgurjar/Devpatelgurjar/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Devpatelgurjar/Devpatelgurjar/output/github-snake.svg" />
+  <img alt="snake eating contributions" src="https://raw.githubusercontent.com/Devpatelgurjar/Devpatelgurjar/output/github-snake-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+---
+
+## 🛸 `> open --transmission-channels`
+
+<div align="center">
+
+<a href="mailto:devpatelgurjar1@gmail.com"><img src="https://img.shields.io/badge/EMAIL-00F5FF?style=for-the-badge&logo=gmail&logoColor=0d1117"/></a>
+<a href="https://www.linkedin.com/in/dev-gurjar-b82bb925b"><img src="https://img.shields.io/badge/LINKEDIN-7B2FF7?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://twitter.com/DevGurjar677025"><img src="https://img.shields.io/badge/TWITTER-FF00C8?style=for-the-badge&logo=x&logoColor=white"/></a>
+<a href="https://github.com/Devpatelgurjar"><img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=16&duration=4000&pause=1500&color=7B2FF7&center=true&vCenter=true&width=600&lines=Let's+build+something+from+the+future.;Open+to+collaborations+%26+opportunities+%F0%9F%9A%80" alt="footer typing"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:FF00C8,50:7B2FF7,100:00F5FF&section=footer" width="100%" alt="footer"/>
+
+</div>
