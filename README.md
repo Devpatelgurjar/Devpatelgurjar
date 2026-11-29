@@ -1,7 +1,7 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:00F5FF,50:7B2FF7,100:FF00C8&text=DEV%20GURJAR&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%E2%9F%A8%20FULL-STACK%20ENGINEER%20%E2%80%A2%20BUILDING%20THE%20WEB%20OF%202050%20%E2%9F%A9&descSize=16&descAlignY=60" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:00F5FF,50:7B2FF7,100:FF00C8&text=DEV%20GURJAR&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%E2%9F%A8%20FULL-STACK%20ENGINEER%20%E2%80%A2%20BUILDING%20THE%20WEB%20OF%20FUTURE%20%E2%9F%A9&descSize=16&descAlignY=60" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3000&pause=900&color=00F5FF&center=true&vCenter=true&multiline=false&width=720&height=50&lines=%3E+initializing+dev_gurjar.exe+...;%3E+React+%7C+Node+%7C+Express+%7C+MongoDB;%3E+Frontend+%E2%86%92+Backend+%E2%86%92+Full-Stack;%3E+Turning+coffee+into+scalable+code+%E2%98%95;%3E+status%3A+ONLINE+%F0%9F%9F%A2" alt="Typing SVG" />
@@ -11,7 +11,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=Devpatelgurjar&label=NEURAL+LINK+VISITS&color=7B2FF7&style=for-the-badge" alt="views"/>
 <img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-00F5FF?style=for-the-badge&labelColor=0d1117" alt="status"/>
-<img src="https://img.shields.io/badge/BASE-INDORE%2C_INDIA-FF00C8?style=for-the-badge&labelColor=0d1117" alt="location"/>
+<img src="https://img.shields.io/badge/BASE-BHOPAL%2C_INDIA-FF00C8?style=for-the-badge&labelColor=0d1117" alt="location"/>
 
 </div>
 
@@ -95,9 +95,6 @@ const dev = {
 
 <img src="https://streak-stats.demolab.com?user=Devpatelgurjar&theme=tokyonight&hide_border=true&background=0d1117&ring=7B2FF7&fire=FF00C8&currStreakLabel=00F5FF&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="streak"/>
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Devpatelgurjar&bg_color=0d1117&color=00F5FF&line=7B2FF7&point=FF00C8&area=true&area_color=7B2FF7&hide_border=true&title_color=00F5FF" width="100%" alt="activity graph"/>
 
 </div>
 
@@ -135,7 +132,7 @@ const dev = {
 <a href="mailto:devpatelgurjar1@gmail.com"><img src="https://img.shields.io/badge/EMAIL-00F5FF?style=for-the-badge&logo=gmail&logoColor=0d1117"/></a>
 <a href="https://www.linkedin.com/in/dev-gurjar-b82bb925b"><img src="https://img.shields.io/badge/LINKEDIN-7B2FF7?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://twitter.com/DevGurjar677025"><img src="https://img.shields.io/badge/TWITTER-FF00C8?style=for-the-badge&logo=x&logoColor=white"/></a>
-<a href="https://github.com/Devpatelgurjar"><img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Devpatelgurjar"><img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=0d1117"/></a>
 
 <br/><br/>
 
