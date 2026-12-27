@@ -125,6 +125,16 @@ const dev = {
 
 ---
 
+## 💬 `> echo --quote-of-the-day`
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote of the Day" />
+
+</div>
+
+---
+
 ## 🛸 `> open --transmission-channels`
 
 <div align="center">
