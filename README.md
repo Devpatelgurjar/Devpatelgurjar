@@ -34,7 +34,7 @@ const dev = {
 };
 ```
 
-> 🛰️ *"The best interface is the one that feels like the future and works like magic."*
+> 🛰️ *"The best interface is the one that feels like the future and works like magic"*
 
 <br/>
 
